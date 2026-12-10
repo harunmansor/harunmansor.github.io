@@ -30,6 +30,11 @@
                         {{ .LinkTitle }}
                     </a>
                     {{- end }}
+                    {{- range site.Params.sidebarExternalLinks }}
+                    {{- if eq .section $category.LinkTitle }}
+                    <a class="sidebar-child-link" href="{{ .url }}">{{ .title }}</a>
+                    {{- end }}
+                    {{- end }}
                 </div>
             </details>
             {{- end }}

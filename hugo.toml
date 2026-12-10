@@ -22,6 +22,12 @@ theme = 'PaperMod'
   ShowShareButtons = true
   ShowReadingTime = true
   ShowBreadCrumbs = true
+
+  [[params.sidebarExternalLinks]]
+    section = "Mobile Security"
+    title = "Reproducing CVE-2026-103922: WebView Origin Confusion"
+    url = "https://notes.netbytesec.com/2026/10/reproducing-cve-2026-103922-webview.html"
+
   [params.homeInfoParams]
     Title = "A blog on security — and sometimes, other thoughts too"
     Content = "Malaysian cybersecurity enthusiast documenting his journey in the world of security. Aka **Cresp0**"
